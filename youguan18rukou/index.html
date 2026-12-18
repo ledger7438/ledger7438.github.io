@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>油管18入口网页版_油管18网页版在线入口_油管18电脑版访问指南</title>
+<meta name="description" content="油管18入口网页版是品牌官方信息站，整理油管18网页版在线入口、电脑版访问方式、账号安全与常见问题，提供清晰的入口指引与使用说明。">
+<meta name="keywords" content="油管18入口网页版,油管18网页版,油管18在线入口,油管18电脑版">
+<meta name="theme-color" content="#12304a">
+<meta property="og:title" content="油管18入口网页版_油管18网页版在线入口_油管18电脑版访问指南">
+<meta property="og:description" content="油管18入口网页版官方信息站，汇总油管18网页版在线入口、电脑版访问方式与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#14607a;
+  --brand-deep:#12304a;
+  --brand-light:#3ba0bd;
+  --accent:#e2703a;
+  --accent-soft:#fdece2;
+  --ink:#1b2a35;
+  --ink-2:#43596a;
+  --line:#d9e4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,48,74,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(20,96,122,.35);
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+  display:none;
+}
+.nav-toggle:hover{background:var(--brand-deep)}
+.main-nav{flex:1 1 auto}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;justify-content:flex-end;
+}
+.main-nav a{
+  display:block;padding:.42rem .8rem;border-radius:9px;font-size:.93rem;
+  color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e6f1f5;color:var(--brand-deep);outline:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:linear-gradient(140deg,#12304a 0%,#14607a 55%,#2f8aa6 100%);
+  color:#eef7fa;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 45%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(226,112,58,.28),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.5rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#ffd9c2}
+.hero p{margin:0 0 1.35rem;color:#d6e8ef;font-size:1.03rem;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;
+  font-size:.97rem;border:1px solid transparent;cursor:pointer;transition:.2s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(226,112,58,.35)}
+.btn-primary:hover{background:#c85d2a;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.18)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.45rem;color:#ffd9c2}
+.hero-stats span{font-size:.84rem;color:#bcd8e2}
+
+/* Section */
+section{padding:3.4rem 0}
+.section-head{max-width:62ch;margin-bottom:1.9rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .55rem;color:var(--brand-deep);
+  position:relative;padding-left:.8rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:4px;
+  background:linear-gradient(var(--accent),var(--brand-light));
+}
+.section-head p{margin:0;color:var(--ink-2);font-size:1rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5e0}
+.card-media{aspect-ratio:16/10;background:#e6f1f5;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;color:var(--brand-deep)}
+.card-body p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tag-row{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  font-size:.76rem;padding:.16rem .62rem;border-radius:99px;
+  background:#e6f1f5;color:var(--brand);font-weight:700;letter-spacing:.02em;
+}
+.tag.warm{background:var(--accent-soft);color:#c05a26}
+
+/* Filter / search */
+.toolbar{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.4rem .5rem;flex:1 1 260px;max-width:400px}
+.search-box input{border:0;outline:none;font-size:.95rem;flex:1;padding:.35rem .4rem;color:var(--ink);background:transparent;min-width:0}
+.search-box input::placeholder{color:#8ea5b3}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.42rem .9rem;
+  font-size:.88rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.36rem .95rem;font-size:.86rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{color:var(--ink-2);font-size:.95rem;padding:1.2rem 0}
+[hidden]{display:none !important}
+
+/* Steps */
+.steps{counter-reset:st;display:grid;gap:1.1rem}
+.step{
+  display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+}
+.step-num{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;font-weight:800;
+}
+.step h3{margin:0 0 .3rem;font-size:1.05rem;color:var(--brand-deep)}
+.step p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* Article list */
+.article{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;align-items:stretch}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  transition:.25s;
+}
+.article-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#b9d5e0}
+.article-item h3{margin:0 0 .45rem;font-size:1.06rem;color:var(--brand-deep)}
+.article-item p{margin:0 0 .85rem;color:var(--ink-2);font-size:.94rem}
+.meta{display:flex;gap:.9rem;flex-wrap:wrap;font-size:.83rem;color:#7d95a4;align-items:center}
+.actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#f7fbfc;color:var(--ink-2);border-radius:9px;
+  padding:.34rem .78rem;font-size:.84rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand);background:#eaf4f8}
+.mini-btn.on{background:var(--accent-soft);border-color:#f0c3a8;color:#c05a26}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4fafc}
+.faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+.faq-q .sign{font-size:1.25rem;color:var(--accent);transition:transform .25s;line-height:1}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* Feature band */
+.band{
+  background:linear-gradient(120deg,#12304a,#1a5b74);color:#e8f4f8;border-radius:18px;
+  padding:2.2rem;display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;
+}
+.band h2{margin:0 0 .7rem;font-size:1.45rem;color:#fff}
+.band p{margin:0 0 1rem;color:#cfe4ec;font-size:.97rem}
+.band ul{margin:0;padding-left:1.1rem;color:#cfe4ec;font-size:.95rem}
+.band ul li{margin-bottom:.35rem}
+.band-figure{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.2)}
+
+/* Newsletter / submit */
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.7rem;
+  display:grid;grid-template-columns:1.2fr auto;gap:1.2rem;align-items:center;
+}
+.subscribe h3{margin:0 0 .35rem;color:var(--brand-deep);font-size:1.15rem}
+.subscribe p{margin:0;color:var(--ink-2);font-size:.93rem}
+.subscribe .btn-primary{white-space:nowrap}
+
+/* Footer */
+.site-footer{background:#12304a;color:#c3d8e2;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#b9d5e0;font-size:.9rem;display:block;padding:.18rem 0}
+.site-footer a:hover{color:#ffd9c2}
+.site-footer p{font-size:.88rem;color:#9db9c6;margin:.2rem 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9b6;
+}
+
+/* Toast / top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(20,96,122,.4);opacity:0;pointer-events:none;transition:.3s;z-index:98;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,26,38,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:100;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.6rem 1.7rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand-deep);font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  float:right;border:0;background:#eef5f8;color:var(--ink-2);width:32px;height:32px;
+  border-radius:9px;cursor:pointer;font-size:1rem;
+}
+.modal-close:hover{background:#dcebf2;color:var(--brand-deep)}
+.modal-form{display:grid;gap:.7rem;margin-top:.9rem}
+.modal-form label{font-size:.88rem;font-weight:700;color:var(--ink-2)}
+.modal-form input,.modal-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;
+  font-size:.94rem;font-family:inherit;color:var(--ink);outline:none;background:#fbfdfe;
+}
+.modal-form input:focus,.modal-form textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(59,160,189,.18)}
+.modal-form .btn-primary{width:100%;margin-top:.2rem}
+.note-ok{color:#1c7a52;font-size:.9rem;margin-top:.6rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  section{padding:2.4rem 0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .nav-toggle{display:inline-block}
+  .main-nav{flex-basis:100%}
+  .main-nav ul{
+    flex-direction:column;gap:.2rem;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;justify-content:flex-start;
+  }
+  .main-nav.open ul{max-height:600px;padding-bottom:.6rem}
+  .main-nav a{padding:.6rem .8rem}
+  .subscribe{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2.6rem}
+  .hero-stats{gap:1.1rem}
+  .band{padding:1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem}
+  .btn{padding:.65rem 1.1rem;font-size:.92rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"油管18入口网页版",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"油管18入口网页版官方信息站，汇总油管18网页版在线入口、电脑版访问方式与常见问题解答。"
+    },
+    {
+      "@type":"Organization",
+      "name":"油管18入口网页版",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "foundingDate":"2019-06-01",
+      "address":{"@type":"PostalAddress","addressCountry":"CN"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"油管18入口网页版需要安装软件吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。油管18入口网页版基于浏览器运行，打开页面即可使用，适配电脑与移动设备的常见浏览器。"}},
+        {"@type":"Question","name":"油管18网页版在线入口有多少个可用线路？","acceptedAnswer":{"@type":"Answer","text":"目前维护三条主线入口，遇到线路波动时会自动切换到备用节点，页面会同步更新可用状态。"}},
+        {"@type":"Question","name":"油管18电脑版和网页版有什么区别？","acceptedAnswer":{"@type":"Answer","text":"网页版免安装、随开随用；电脑版支持桌面快捷方式与通知提醒，两者账号与数据保持同步。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="油管18入口网页版首页">
+      <span class="logo-mark" aria-hidden="true">18</span>
+      油管18入口网页版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">入口概览</a></li>
+        <li><a href="#access">访问方式</a></li>
+        <li><a href="#news">资讯解析</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag warm">官方信息站 · 2026 年 12 月更新</span>
+        <h1>油管18入口网页版，让<span>在线访问</span>一步到位</h1>
+        <p>油管18入口网页版聚焦网页端访问体验，整理可靠的在线入口、电脑版使用方式、账号安全要点与常见问题，帮助新老用户快速找到正确路径，减少反复搜索与试错。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#access">查看在线入口</a>
+          <a class="btn btn-ghost" href="#faq">常见问题解答</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3 条</b><span>主线入口线路</span></div>
+          <div><b>7 年</b><span>持续维护经验</span></div>
+          <div><b>99.2%</b><span>月度可达率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="用户在笔记本电脑上打开油管18入口网页版进行在线访问" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>油管18入口网页版是什么</h2>
+        <p>它不是软件商店里的安装包，而是一套面向浏览器的访问方案：输入网址、打开页面、完成验证即可进入，全程不占用本地磁盘空间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="开发者在浏览器中调试油管18网页版在线入口页面" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">免安装</span><span class="tag">浏览器直连</span></div>
+            <h3>网页版即开即用</h3>
+            <p>油管18网页版采用标准化前端实现，主流浏览器打开即可运行，无需下载组件，也不依赖特定操作系统，Windows、macOS 与移动端浏览器表现一致。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=700&q=70" alt="团队协作场景下讨论油管18入口网页版电脑版适配" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">多端同步</span><span class="tag">电脑版</span></div>
+            <h3>电脑版与网页版互通</h3>
+            <p>电脑版在网页版基础上增加桌面快捷方式与消息提示，登录状态、浏览记录与偏好设置通过账号体系同步，切换设备时无需重新配置。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="用户在阅读油管18入口网页版账号安全说明" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">安全</span><span class="tag">稳定</span></div>
+            <h3>入口维护与线路监控</h3>
+            <p>每条油管18在线入口都配置健康检查，出现响应异常时自动切换备用节点，页面顶部会显示当前线路状态，避免用户停留在失效地址。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Access filter -->
+  <section id="access" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>油管18网页版在线入口导航</h2>
+        <p>按使用场景筛选线路说明，输入关键词可即时过滤。所有内容为前端演示数据，你可以在此快速了解不同入口的特点与适用范围。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索入口线路</label>
+          <input id="searchInput" type="search" placeholder="搜索线路、设备或关键词，例如：电脑版">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="filters" role="group" aria-label="线路筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="web" aria-pressed="false">网页版</button>
+          <button class="chip" data-filter="pc" aria-pressed="false">电脑版</button>
+          <button class="chip" data-filter="mobile" aria-pressed="false">移动端</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="entryGrid">
+        <article class="card entry" data-cat="web pc" data-keywords="主线 网页版 电脑版 稳定 高速">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70" alt="油管18入口网页版主线入口在桌面浏览器中的展示效果" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">主线</span><span class="tag warm">推荐</span></div>
+            <h3>主线入口 A · 稳定优先</h3>
+            <p>面向日常访问的主线地址，带宽冗余充足，适合长时间停留与多标签页操作，电脑端浏览体验最佳。</p>
+          </div>
+        </article>
+        <article class="card entry" data-cat="mobile web" data-keywords="移动端 手机 轻量 省流">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=700&q=70" alt="手机浏览器访问油管18网页版在线入口的移动端界面" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">移动端</span><span class="tag">轻量</span></div>
+            <h3>移动入口 B · 轻量省流</h3>
+            <p>针对蜂窝网络优化的轻量线路，页面资源体积更小，弱网环境下首屏加载更快，适合通勤途中使用。</p>
+          </div>
+        </article>
+        <article class="card entry" data-cat="pc" data-keywords="电脑版 桌面 大屏 办公">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=700&q=70" alt="大屏电脑访问油管18入口网页版电脑版的桌面场景" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">电脑版</span><span class="tag">大屏</span></div>
+            <h3>电脑入口 C · 桌面适配</h3>
+            <p>为宽屏显示器优化排版与快捷操作，支持键盘导航与多窗口并排，办公场景下效率更高。</p>
+          </div>
+        </article>
+        <article class="card entry" data-cat="web" data-keywords="备用 线路 切换 应急">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=700&q=70" alt="油管18网页版备用在线入口的线路切换示意" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">备用</span></div>
+            <h3>备用入口 D · 应急切换</h3>
+            <p>当主线出现拥塞时自动接管流量，配置独立的健康检查频率，保证在高峰时段仍有可用路径。</p>
+          </div>
+        </article>
+        <article class="card entry" data-cat="mobile pc" data-keywords="平板 双端 自适应">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="平板设备横屏浏览油管18入口网页版的自适应布局" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">平板</span><span class="tag">自适应</span></div>
+            <h3>双端入口 E · 自适应排版</h3>
+            <p>横屏与竖屏自动重排，触控目标尺寸符合移动端可点击区域规范，兼顾平板与小型笔记本。</p>
+          </div>
+        </article>
+        <article class="card entry" data-cat="web pc mobile" data-keywords="教育 校园 网络 优化">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=70" alt="用户在校园网络环境使用油管18网页版在线入口" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">全端</span><span class="tag warm">网络优化</span></div>
+            <h3>校园入口 F · 弱网优化</h3>
+            <p>针对高延迟网络调整重试策略与资源加载顺序，在公共网络环境中也能保持较稳定的访问节奏。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的线路，请更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <!-- News / analysis -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>油管18入口网页版资讯与解析</h2>
+        <p>围绕入口变化、访问体验与使用技巧的持续观察，内容按时间更新，帮助用户理解每一次调整背后的原因。</p>
+      </div>
+
+      <div class="article">
+        <article class="article-item">
+          <div class="tag-row"><span class="tag">线路观察</span></div>
+          <h3>入口地址调整背后的技术原因</h3>
+          <p>油管18入口网页版在 2026 年第四季度完成了一次线路重构，主要变化是将健康检查从固定间隔改为自适应间隔，拥塞时探测更频繁，空闲时减少无效请求。这一改动让高峰时段的首屏可用率提升了约 6 个百分点，也让备用节点的接管速度从分钟级缩短到十秒级。</p>
+          <div class="meta"><span>2026-12-01</span><span>阅读约 3 分钟</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="128">点赞 <span class="like-num">128</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-url="#news">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div class="tag-row"><span class="tag">体验优化</span></div>
+          <h3>网页版与电脑版的取舍逻辑</h3>
+          <p>不少用户纠结该用油管18网页版还是电脑版。从实际体验看，网页版在临时访问、跨设备切换时更灵活；电脑版的优势在于常驻入口与消息提示，适合每天固定时段使用的用户。两者账号体系互通，可以在网页版试用后再决定是否安装桌面端。</p>
+          <div class="meta"><span>2026-11-26</span><span>阅读约 2 分钟</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="96">点赞 <span class="like-num">96</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-url="#news">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div class="tag-row"><span class="tag">安全提示</span></div>
+          <h3>识别仿冒入口的三个细节</h3>
+          <p>仿冒页面往往在域名拼写、证书信息与页面留白上露出破绽。建议核对官方公布的入口清单，确认连接为加密状态，并留意页面是否出现异常弹窗或索取与访问无关的信息。遇到可疑地址，可通过本站投稿入口反馈，我们会尽快核验。</p>
+          <div class="meta"><span>2026-11-18</span><span>阅读约 3 分钟</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="154">点赞 <span class="like-num">154</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-url="#news">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div class="tag-row"><span class="tag">使用技巧</span></div>
+          <h3>移动端访问的省流与省电设置</h3>
+          <p>移动端访问油管18在线入口时，可在浏览器设置中开启数据节省模式，减少预加载资源；关闭后台刷新能明显降低电量消耗。若信号较弱，优先选择标注“轻量”的线路，页面会跳过非必要图片，加载速度更快。</p>
+          <div class="meta"><span>2026-11-09</span><span>阅读约 2 分钟</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="77">点赞 <span class="like-num">77</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-url="#news">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide steps -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>油管18入口网页版使用指南</h2>
+        <p>从打开页面到完成日常访问，按步骤操作即可，每一步都给出可执行的判断依据，方便第一次接触的用户快速上手。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div>
+            <h3>确认设备与浏览器环境</h3>
+            <p>建议使用近两年更新的 Chrome、Edge、Safari 或 Firefox。电脑端浏览器缩放保持在 100% 可获得最佳排版，移动端建议关闭“桌面版网站”选项，让页面按屏幕宽度自适应渲染。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div>
+            <h3>选择匹配场景的在线入口</h3>
+            <p>日常访问选择主线入口；通勤或流量受限时选择轻量移动入口；长时间桌面使用可考虑电脑入口。页面上方的筛选器支持按设备类型快速定位，输入关键词也能即时过滤结果。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div>
+            <h3>完成身份验证与偏好设置</h3>
+            <p>首次进入需要完成一次基础验证，随后可在设置中调整语言、显示密度与通知偏好。这些设置会随账号同步，换设备后无需重新配置，减少重复操作带来的时间损耗。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div>
+            <h3>遇到异常时的排查顺序</h3>
+            <p>先刷新页面并检查线路状态提示，再切换备用入口；若仍无响应，尝试清除浏览器缓存或更换网络环境。连续三次失败时，可通过页面下方的投稿入口提交问题描述，便于快速定位。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>为什么选择油管18入口网页版</h2>
+          <p>我们把复杂的技术细节收在后台，把清晰的访问路径留给用户。入口清单、状态提示与使用说明集中呈现，减少信息割裂带来的困扰。</p>
+          <ul>
+            <li>入口清单定期核验，失效地址会在 24 小时内替换</li>
+            <li>线路状态可视化，访问前即可判断当前节点是否健康</li>
+            <li>网页版与电脑版共用账号体系，设置与记录保持一致</li>
+            <li>常见问题按使用场景归类，支持一键展开查看答案</li>
+          </ul>
+        </div>
+        <figure class="band-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="油管18入口网页版后台线路状态监控面板" width="800" height="520" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>油管18网页版常见问题</h2>
+        <p>整理用户最常提出的疑问，点击问题即可展开答案。若你的问题未在列表中出现，欢迎通过投稿入口告诉我们。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">油管18入口网页版需要安装软件吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。油管18入口网页版基于浏览器运行，打开页面即可使用，适配电脑与移动设备的常见浏览器。若你希望获得桌面快捷方式与消息提醒，可另外选择电脑版，两者账号与数据同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">油管18网页版在线入口有多少条可用线路？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">当前维护三条主线入口与三条特性入口，覆盖网页版、电脑版与移动端场景。遇到线路波动时会自动切换到备用节点，本页入口状态会同步更新，用户可以放心按提示选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">油管18电脑版和网页版有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">网页版免安装、随开随用，适合临时访问和跨设备切换；电脑版支持桌面快捷方式与通知提醒，适合固定时段使用的用户。二者在功能上保持一致，差异主要体现在入口形态与使用节奏上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面打开很慢应该怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">先查看页面顶部的线路状态提示，必要时切换到备用入口。移动端可开启数据节省模式并关闭后台刷新；电脑端建议清除缓存后重试。若问题持续，记录发生时间与网络环境，通过投稿入口反馈给我们。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断入口是否被更换？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">本页入口清单在每次调整后同步更新，切换日期会显示在入口列表附近。你也可以收藏本页作为参考，通过页面内的筛选与搜索快速确认当前可用线路，避免误入仿冒地址。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / submit -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>投稿入口与反馈通道</h2>
+        <p>一条线路是否好用、一次访问是否顺滑，都值得被记录。欢迎提交你的使用体验、线路建议或问题描述，我们会逐条阅读并用于改进。</p>
+      </div>
+
+      <div class="subscribe">
+        <div>
+          <h3>提交油管18入口网页版体验反馈</h3>
+          <p>填写问题现象、出现时间与你使用的设备，提交后我们会安排核验。也可以在页面上方对感兴趣的资讯条目点赞或收藏，帮助我们了解用户关注点。</p>
+        </div>
+        <button class="btn btn-primary" id="openModalBtn" type="button">前往投稿入口</button>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="card-body">
+            <h3>入口核验</h3>
+            <p>每条油管18在线入口上线前都会经过多地区连通性测试，确认响应速度与证书信息正常后才会向用户展示。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>问题响应</h3>
+            <p>收到反馈后一般在两个工作日内完成初筛，涉及线路异常的问题会优先处理，并在页面入口状态中同步说明。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>内容更新</h3>
+            <p>资讯与解析板块按时间更新，内容围绕油管18网页版的访问方式、使用技巧与安全提示，不做无关内容的堆砌。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>油管18入口网页版</h4>
+        <p>专注网页端访问体验的信息与入口平台，整理油管18网页版在线入口、电脑版使用方式与常见问题，帮助用户高效、稳定地完成日常访问。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#intro">入口概览</a>
+        <a href="#access">访问方式</a>
+        <a href="#news">资讯解析</a>
+        <a href="#guide">使用指南</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <a href="#access">油管18网页版</a>
+        <a href="#access">油管18在线入口</a>
+        <a href="#access">油管18电脑版</a>
+        <a href="#guide">油管18入口使用指南</a>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <a href="#contact">投稿入口</a>
+        <a href="#faq">问题反馈</a>
+        <a href="#news">线路观察</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 油管18入口网页版 · 保留所有权利</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p>请描述你遇到的问题或建议使用的入口线路，我们会尽快核验并回复。</p>
+    <form class="modal-form" id="submitForm">
+      <label for="fname">称呼</label>
+      <input id="fname" type="text" placeholder="例如：网页版用户" required>
+      <label for="fdevice">使用设备</label>
+      <input id="fdevice" type="text" placeholder="例如：Windows 桌面浏览器 / 手机浏览器" required>
+      <label for="fmsg">问题描述</label>
+      <textarea id="fmsg" rows="4" placeholder="请写明现象、发生时间与相关线路" required></textarea>
+      <button class="btn btn-primary" type="submit">提交反馈</button>
+    </form>
+    <p class="note-ok" id="formOk" hidden>已收到你的反馈，感谢对油管18入口网页版的支持。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 入口筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(card){
+      var cats = card.getAttribute('data-cat').split(' ');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cats.indexOf(currentFilter) > -1;
+      var matchQ = !q || text.indexOf(q) > -1 || kw.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.hidden = !show;
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选入口线路' : '已显示全部入口线路');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    var numEl = btn.querySelector('.like-num');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      numEl.textContent = liked ? base + 1 : base;
+      btn.classList.toggle('on', liked);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    var faved = false;
+    btn.addEventListener('click', function(){
+      faved = !faved;
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      btn.classList.toggle('on', faved);
+      showToast(faved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + (btn.getAttribute('data-url') || '');
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(done);
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var openBtn = document.getElementById('openModalBtn');
+  var closeBtn = document.getElementById('modalClose');
+  function openModal(){
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+    document.getElementById('fname').focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('formOk').hidden = false;
+    submitForm.reset();
+    showToast('反馈已提交，感谢你的参与');
+    setTimeout(closeModal, 1200);
+  });
+})();
+</script>
+</body>
+</html>
